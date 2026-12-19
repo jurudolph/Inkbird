@@ -3,7 +3,7 @@
 ## Skripte für den ioBroker zum Extrahieren von Daten aus dem Tuya Adapter für die Inkbird Gateways IBS-M1 (Gen2) und IBS-M2
 Voraussetzung für die Verwendung der Skripte ist, dass
 1. das Inkbird Gateway bereits nach Anleitung des Tuya Adapters eingebunden ist (siehe auch den Punkt TUYA oder die Anleitung zum Tuya Adapter)
-2. das Skript für das eigene Gateway konfiguriert wird.
+2. das Skript für das eigene Gateway konfiguriert wird:
 
     In Zeile 8 MUSS für die sID die eigene Device ID des Gateways aus dem Tuya Adapter übernommen werde.
    
