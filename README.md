@@ -6,7 +6,9 @@ Voraussetzung für die Verwendung der Skripte ist, dass
 2. das Skript für das eigene Gateway konfiguriert wird.
 
     In Zeile 8 MUSS für die sID die eigene Device ID des Gateways aus dem Tuya Adapter übernommen werde.
+   
     In Zeile 9 KANN der Zielbereich userdata angepasst werden.
+   
     In Zeile 10 ist die Tuya Instanz hinterlegt. Falls nicht "tuya.0" dann bitte anpassen.
 
 
