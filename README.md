@@ -5,11 +5,9 @@ Voraussetzung für die Verwendung der Skripte ist, dass
 1. das Inkbird Gateway bereits nach Anleitung des Tuya Adapters eingebunden ist (siehe auch den Punkt TUYA oder die Anleitung zum Tuya Adapter)
 2. das Skript für das eigene Gateway konfiguriert wird.
 
-In Zeile 8 MUSS für die sID die eigene Device ID des Gateways aus dem Tuya Adapter übernommen werde.
-
-In Zeile 9 KANN der Zielbereich userdata angepasst werden.
-
-In Zeile 10 ist die Tuya Instanz hinterlegt. Falls nicht "tuya.0" dann bitte anpassen.
+    In Zeile 8 MUSS für die sID die eigene Device ID des Gateways aus dem Tuya Adapter übernommen werde.
+    In Zeile 9 KANN der Zielbereich userdata angepasst werden.
+    In Zeile 10 ist die Tuya Instanz hinterlegt. Falls nicht "tuya.0" dann bitte anpassen.
 
 
 ### IBS-M1
